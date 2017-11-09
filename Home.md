@@ -31,6 +31,7 @@ Solves the problem of how to store incremental changes to a collection of files 
 Binary diff tools/algorithms
 -----
 
+* Interesting [Blog Article](https://cedarandthistle.wordpress.com/2009/11/06/on-binary-delta-algorithms/)
 * A promising-looking fork of BsDiff, for size: <https://github.com/thoughtpolice/minibsdiff>
     - link to general info page: <http://justsolve.archiveteam.org/wiki/Bsdiff>
 * Xdelta [Wikipedia page](https://en.wikipedia.org/wiki/Xdelta), [GitHub](https://github.com/jmacd/xdelta)
@@ -74,7 +75,6 @@ Interesting, Possibly Useful Techniques
 * [Bloom Filters](https://en.wikipedia.org/wiki/Bloom_filter)
 * [Rolling Hashes](https://en.wikipedia.org/wiki/Rolling_hash)
 * [Nearest-Neighbour Search](https://en.wikipedia.org/wiki/Nearest_neighbor_search)
-
 
 ### More Abstract Techniques
 
