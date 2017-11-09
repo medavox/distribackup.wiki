@@ -41,7 +41,13 @@ Relevant BitTorrent Enhancement Proposals (BEPs)
 * [Index of BEPs](http://bittorrent.org/beps/bep_0000.html)
 * [DHT Protocol](http://www.bittorrent.org/beps/bep_0005.html)
 * [The BitTorrent Protocol Specification](http://bittorrent.org/beps/bep_0003.html)
+* [Peer Exchange](http://www.bittorrent.org/beps/bep_0011.html)
+* [uTP](http://www.bittorrent.org/beps/bep_0029.html)
 
+
+uTP
+---
+* [Java implementation](https://sourceforge.net/projects/javautp/files/?source=navbar)
 
 Maybe not-so-relevant BEPs
 ------
