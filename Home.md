@@ -35,6 +35,13 @@ Binary diff tools/algorithms
     - link to general info page: <http://justsolve.archiveteam.org/wiki/Bsdiff>
 * Xdelta [Wikipedia page](https://en.wikipedia.org/wiki/Xdelta), [GitHub](https://github.com/jmacd/xdelta)
 
+[uTP](https://en.wikipedia.org/wiki/Micro_Transport_Protocol)
+---
+* [Original implementation](https://github.com/bittorrent/libutp)
+* [Java implementation](https://sourceforge.net/projects/javautp/files/?source=navbar)
+* [Another Java implementation](https://github.com/iiljkic/utp4j)
+* [BEP page](http://www.bittorrent.org/beps/bep_0029.html)
+
 Relevant BitTorrent Enhancement Proposals (BEPs)
 ------
 
@@ -42,14 +49,6 @@ Relevant BitTorrent Enhancement Proposals (BEPs)
 * [DHT Protocol](http://www.bittorrent.org/beps/bep_0005.html)
 * [The BitTorrent Protocol Specification](http://bittorrent.org/beps/bep_0003.html)
 * [Peer Exchange](http://www.bittorrent.org/beps/bep_0011.html)
-
-
-[uTP](https://en.wikipedia.org/wiki/Micro_Transport_Protocol)
----
-* [Original implementation](https://github.com/bittorrent/libutp)
-* [Java implementation](https://sourceforge.net/projects/javautp/files/?source=navbar)
-* [Another Java implementation](https://github.com/iiljkic/utp4j)
-* [BEP page](http://www.bittorrent.org/beps/bep_0029.html)
 
 Maybe not-so-relevant BEPs
 ------
