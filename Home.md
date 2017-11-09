@@ -23,17 +23,17 @@ Git
 
 Solves the problem of how to store incremental changes to a collection of files in an efficient(sort of) way
 
+* [Git Internals -- Git Objects](https://www.git-scm.com/book/en/v2/Git-Internals-Git-Objects)
+* [Technical Documentation](https://github.com/git/git/tree/master/Documentation/technical)
 * From-scratch implementation of Git in javascript, as a learning exercise: <https://gitlet.maryrosecook.com>
-* [Git from the Inside Out](https://codewords.recurse.com/issues/two/git-from-the-inside-out)
-
+* Accompanying article: [Git from the Inside Out](https://codewords.recurse.com/issues/two/git-from-the-inside-out)
 
 Binary diff tools/algorithms
 -----
 
 * A promising-looking fork of BsDiff, for size: <https://github.com/thoughtpolice/minibsdiff>
     - link to general info page: <http://justsolve.archiveteam.org/wiki/Bsdiff>
-* [Xdelta](https://en.wikipedia.org/wiki/Xdelta)
-
+* Xdelta [Wikipedia page](https://en.wikipedia.org/wiki/Xdelta), [GitHub](https://github.com/jmacd/xdelta)
 
 Relevant BitTorrent Enhancement Proposals (BEPs)
 ------
@@ -42,12 +42,14 @@ Relevant BitTorrent Enhancement Proposals (BEPs)
 * [DHT Protocol](http://www.bittorrent.org/beps/bep_0005.html)
 * [The BitTorrent Protocol Specification](http://bittorrent.org/beps/bep_0003.html)
 * [Peer Exchange](http://www.bittorrent.org/beps/bep_0011.html)
-* [uTP](http://www.bittorrent.org/beps/bep_0029.html)
 
 
-uTP
+[uTP](https://en.wikipedia.org/wiki/Micro_Transport_Protocol)
 ---
+* [Original implementation](https://github.com/bittorrent/libutp)
 * [Java implementation](https://sourceforge.net/projects/javautp/files/?source=navbar)
+* [Another Java implementation](https://github.com/iiljkic/utp4j)
+* [BEP page](http://www.bittorrent.org/beps/bep_0029.html)
 
 Maybe not-so-relevant BEPs
 ------
