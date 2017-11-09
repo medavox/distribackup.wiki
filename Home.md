@@ -1,11 +1,31 @@
 Useful Links
 ====
 
-https://github.com/bup/bup/blob/master/lib/bup/bupsplit.c
-
 <https://stackoverflow.com/questions/9478023/is-the-git-binary-diff-algorithm-delta-storage-standardized/9478566#9478566>
 
-From-scratch implementation of Git in javascript, as a learning exercise: <https://gitlet.maryrosecook.com>
+[Bup](https://github.com/bup/bup)
+----
+
+Solves the problem of how split changes into chunks
+
+* [Bupsplit.c](https://github.com/bup/bup/blob/master/lib/bup/bupsplit.c), which (probably) contains the useful bits
+* [Bup's Design](https://raw.githubusercontent.com/bup/bup/master/DESIGN)
+
+Rsync
+-----
+
+Sends the minimum amount of data over the network to update a file
+
+* [How Rsync Works](https://rsync.samba.org/how-rsync-works.html)
+
+Git
+----
+
+Solves the problem of how to store incremental changes to a collection of files in an efficient(sort of) way
+
+* From-scratch implementation of Git in javascript, as a learning exercise: <https://gitlet.maryrosecook.com>
+* [Git from the Inside Out](https://codewords.recurse.com/issues/two/git-from-the-inside-out)
+
 
 Binary diff tools/algorithms
 -----
@@ -16,6 +36,14 @@ Binary diff tools/algorithms
 
 
 Relevant BitTorrent Enhancement Proposals (BEPs)
+------
+
+* [Index of BEPs](http://bittorrent.org/beps/bep_0000.html)
+* [DHT Protocol](http://www.bittorrent.org/beps/bep_0005.html)
+* [The BitTorrent Protocol Specification](http://bittorrent.org/beps/bep_0003.html)
+
+
+Maybe not-so-relevant BEPs
 ------
 
 * [Extension for Peers to Send Metadata Files](http://www.bittorrent.org/beps/bep_0009.html)
