@@ -1,6 +1,3 @@
-Useful Links
-====
-
 <https://stackoverflow.com/questions/9478023/is-the-git-binary-diff-algorithm-delta-storage-standardized/9478566#9478566>
 
 [Bup](https://github.com/bup/bup)
@@ -35,6 +32,8 @@ Binary diff tools/algorithms
 * A promising-looking fork of BsDiff, for size: <https://github.com/thoughtpolice/minibsdiff>
     - link to general info page: <http://justsolve.archiveteam.org/wiki/Bsdiff>
 * Xdelta [Wikipedia page](https://en.wikipedia.org/wiki/Xdelta), [GitHub](https://github.com/jmacd/xdelta)
+* Two forum threads about some guys' binary diff engines, which work on large files (hopefully)
+<https://encode.ru/threads/1357-A-fast-diffing-engine> And <https://encode.ru/threads/1164>
 
 [uTP](https://en.wikipedia.org/wiki/Micro_Transport_Protocol)
 ---
