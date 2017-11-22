@@ -95,3 +95,4 @@ Other interesting software
 * [GitTorrent](https://github.com/cjb/GitTorrent)
 * [inotify tools](https://github.com/rvoicilas/inotify-tools)
 * [bsdiff for java?](https://stackoverflow.com/questions/2546581/is-there-something-like-bsdiff-courgette-for-jar-files)
+* [Veles](https://github.com/codilime/veles) - binary file visualisation tool
